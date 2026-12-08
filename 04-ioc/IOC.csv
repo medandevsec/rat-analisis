@@ -1,0 +1,60 @@
+type,value,context
+domain,mangatraffichub[.]pics,"TDS/apex, Cloudflare-fronted"
+domain,animetrafficpro[.]pics,TDS/apex/affiliate
+domain,animearbacademy[.]pics,TDS/landing/cloaker
+domain,pearsonview[.]com,affiliate source_subid
+subdomain,www[.]mangatraffichub[.]pics,apex variant
+subdomain,b0v[.]mangatraffichub[.]pics,direct/token landing
+subdomain,1xtyq[.]mangatraffichub[.]pics,targeted victim landing
+subdomain,www[.]animetrafficpro[.]pics,apex variant
+subdomain,uukz38[.]animetrafficpro[.]pics,targeted victim landing
+subdomain,www[.]animearbacademy[.]pics,apex variant
+subdomain,tfvq[.]mangatraffichub[.]pics,observed subdomain
+subdomain,aobuy4[.]mangatraffichub[.]pics,observed subdomain
+subdomain,1lnbot[.]mangatraffichub[.]pics,observed subdomain
+ip,85[.]234[.]100[.]100,ClickFix payload host / port 1441424484
+ip,68[.]164[.]4[.]84,ClickFix C2
+ip,158[.]140[.]174[.]67,ClickFix C2
+ip,188[.]114[.]96[.]3,Cloudflare edge AS13335 (shared)
+ip,104[.]16[.]184[.]241,Cloudflare edge AS13335 (shared)
+ip,34[.]160[.]111[.]145,urlscan scanner / Google Cloud
+ip,5[.]9[.]17[.]229,urlscan scanner / Hetzner
+ip,5[.]9[.]17[.]75,urlscan scanner / Hetzner
+asn,AS13335,Cloudflare
+sha256,6C06D9D32008889F8C0D20A96A0B4372600768B00B8D055A7C88B6564F05FD7B,desktop dropped file
+sha256,E900047B47EDD70FE3EEAE4F49C525EB6DB46A9BE0E33A0B28F11B2A4D7FC5E5,Android dropped file
+sha256,CE887876E307F203872B667AFBE313BB45ECA624F6D8ABF5451E7397C1B24734,ffap.bba loader-fetched blob (Triage 261207-ak4lwaaz7t / HA 0/100)
+sha256,81B5B622234B5C53F5B9F5498F7522D521AEC0D7561C28766AD953AC6371869A,ffap.bba variant (urlscan / HA 0/100)
+sha256,B1617C27735930C6F90D01ECA2C6780C9941578B792AB619161D96B2249E72AE,Z308.ps1 loader sample (VT metadata)
+sha256,8AB91074FD71F5479D06289C68F3A06A45712F4EF2AA6B5C73A5495BEE21CA56,Z308.ps1 variant (HA 85/100)
+tls_issuer,Let's Encrypt YE1,certificate issuer
+tls_serial,056E36862502BFE68F08B3B290B573922E77,certificate serial
+tls_san,"*.mangatraffichub[.]pics, mangatraffichub[.]pics",certificate SAN
+tls_not_before,2026-12-04T10:34:24Z,certificate validity
+tls_not_after,2027-03-04T10:34:23Z,certificate validity
+header,x-np-proto: HTTP/2.0,origin/application fingerprint
+header,x-np-t: <angka>,origin/application fingerprint
+header,x-served-by: <subdomain>.<apex>,origin/application fingerprint
+cookie,auth,"tracker cookie, Max-Age=600"
+param,flow_id=109,TDS flow
+param,conversion=T1/T2,tracker conversion
+param,source=subid_t,tracker source
+param,banner=1,tracker banner
+param,campaign=1,tracker campaign
+param,query=t,tracker query
+param,source_subid=530715816-pearsonview[.]com,affiliate subid
+token,BEpARFpw37nnvMybBps1kHszE4cFpn,1xtyq token
+token,0NX8LTJT5PV,uukz38 token
+filename,Z308.ps1,ClickFix loader
+filename,munlq.txt,ClickFix payload
+filename,host.bat,native messaging host installer
+filename,host.ps1,native messaging host installer
+native_host,com.mxokkyqjfxtd,Chrome native messaging host
+extension_id,cjidepdkoojipkagmkmaknboncpgojia,fake 'Save to Google Drive' extension
+detection,Trojan:JS/Phish.AKP!ams,Microsoft Defender detection
+urlscan,01a251c0-0dde-759f-b266-55dac36ae0dc,main scan
+urlscan,01a24ffb-a20e-755a-b615-93065a090c72,second scan
+url,hxxps://animearbacademy[.]pics/indexactiverevenue.php?flow_id=109,TDS/cloaker entry
+url,hxxps://1xtyq[.]mangatraffichub[.]pics/?BEpARFpw37nnvMybBps1kHszE4cFpn,targeted landing
+url,hxxps://uukz38[.]animetrafficpro[.]pics/?0NX8LTJT5PV,targeted landing
+url,hxxp://85[.]234[.]100[.]100/yrjrs/ffap[.]bba,loader-fetched blob

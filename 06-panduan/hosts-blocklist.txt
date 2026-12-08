@@ -1,0 +1,38 @@
+# RAT/TDS campaign host blocklist
+# 13 hostnames; 26 IPv4/IPv6 entries
+# Defensive configuration only. Keep the domains as literal values so the
+# operating system can resolve them to the loopback/null address.
+
+# mangatraffichub.pics
+0.0.0.0 mangatraffichub.pics
+::1 mangatraffichub.pics
+0.0.0.0 www.mangatraffichub.pics
+::1 www.mangatraffichub.pics
+0.0.0.0 b0v.mangatraffichub.pics
+::1 b0v.mangatraffichub.pics
+0.0.0.0 1xtyq.mangatraffichub.pics
+::1 1xtyq.mangatraffichub.pics
+0.0.0.0 tfvq.mangatraffichub.pics
+::1 tfvq.mangatraffichub.pics
+0.0.0.0 aobuy4.mangatraffichub.pics
+::1 aobuy4.mangatraffichub.pics
+0.0.0.0 1lnbot.mangatraffichub.pics
+::1 1lnbot.mangatraffichub.pics
+
+# animetrafficpro.pics
+0.0.0.0 animetrafficpro.pics
+::1 animetrafficpro.pics
+0.0.0.0 www.animetrafficpro.pics
+::1 www.animetrafficpro.pics
+0.0.0.0 uukz38.animetrafficpro.pics
+::1 uukz38.animetrafficpro.pics
+
+# animearbacademy.pics
+0.0.0.0 animearbacademy.pics
+::1 animearbacademy.pics
+0.0.0.0 www.animearbacademy.pics
+::1 www.animearbacademy.pics
+
+# pearsonview.com (affiliate source_subid)
+0.0.0.0 pearsonview.com
+::1 pearsonview.com

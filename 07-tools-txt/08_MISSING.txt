@@ -1,0 +1,48 @@
+SOURCE ASLI YANG TIDAK DITEMUKAN
+================================
+
+- Z308.ps1 (loader; hanya fragmen string dari laporan HA, source penuh belum ditemukan)
+- host.ps1 (native host)
+- host.bat (entrypoint)
+- munlq.txt asli (hanya isi satu baris yang terdokumentasi)
+- JS ekstensi / folder YmFKFCdetmVK
+- com.mxokkyqjfxtd.json asli (hanya struktur yang terdokumentasi)
+- jucheck.exe / 9V4F...exe
+- JavaUpdate.vbs / JavaUpdate.lnk
+- file token/blob 3fKGSS.png, jaw9Bytr4W.png, ifwf.e4
+
+Catatan:
+- HASHES_MASTER.txt dan artifacts/ tidak memuat entri tool tersebut.
+- Paket ini hanya berisi pseudocode/alur, bukan source asli.
+
+STATUS AKUISISI PUBLIK (2026-12-08):
+- Origin 85.234.100.100:80/443 tidak dapat dijangkau (connection refused/timeout), termasuk via relay publik dan VPN.
+- VirusTotal: metadata Z308.ps1 terverifikasi (SHA-256 b1617c27735930c6f90d01eca2c6780c9941578b792ab619161d96b2249e72ae, 498333 bytes), tetapi unduhan API 401/403, UI download 429 RecaptchaRequiredError, dan endpoint /raw 404.
+- MalwareBazaar: API Unauthorized; /download/{hash}/ dialihkan ke verify-ua (hCaptcha); /sample/{hash}/download/ 404.
+- MalwareBazaar hourly feed 2026-12-05-20 s/d 2026-12-08-08: tidak ada hash sampel; daily 2026-12-06.zip (4.29 GB) belum diunduh.
+- ANY.RUN: halaman tugas memakai Cloudflare Turnstile; API report 403 dan PCAP ditandai private.
+- Triage: hash Z308 tidak punya report; ffap.bba ce887876... punya report 261207-ak4lwaaz7t (https://tria.ge/261207-ak4lwaaz7t, 07/12/2026 00:17, 8.2 MB, static-only, score 1/10); ffap.bba 81b5b622... tidak punya report; API 401; unduhan langsung /samples/261207-ak4lwaaz7t/sample.zip -> 303 ke /login, ?download=1 -> 303 lalu 503; z3081707.exe adalah sampel lain.
+- Filescan: pencarian kosong; endpoint report 404.
+- Hybrid Analysis: halaman publik ffap.bba ce887876... score 0/100, AV 0/26, tipe data, 8.2 MiB; ffap.bba 81b5b622... score 0/100, AV 0/23, tipe data, 7.8 MiB; tidak ada threat relationship. Halaman Z308.ps1 varian 8ab91074... = 85/100, AV 2/27, family PowerShell/Obfuscated.CD, report 6b15516051267bc61e00e58e; halaman Z308.ps1 b1617c... = 0/100. Unduhan sampel/report_json/network_pcap/http-response tetap 401.
+- Hybrid Analysis (perilaku): powershell.exe -f "C:\Z308.ps1"; membuat %TEMP%\3zz3ktiy; menulis 3zz3ktiy.0.cs (1058 B), 3zz3ktiy.cmdline (373 B), 3zz3ktiy.out (854 B); csc.exe mengompilasi C# menjadi 3zz3ktiy.dll; lalu GET /yrjrs/ffap.bba ke 85.234.100.100:80 tanpa User-Agent, response 200. Header Content-Length 8631920, ETag "dndmwsq7w162-550fk"; HA response_file_size 12946370 vs Content-Length 8631920 (belum diselesaikan). DNS kosong; host hanya 85.234.100.100.
+- Hybrid Analysis (fragmen): string C# memuat VirtualAlloc, CreateThread, ShowWindow, SetLastError; fragmen PowerShell memuat decoder array/`CreateDelegate([Func[string, scriptblock]])` dan UI timer WPF. Source lengkap, isi 3zz3ktiy.0.cs, dan DLL tetap tidak diperoleh.
+- Hybrid Analysis (halaman/report): halaman varian 4.5 MB memuat initialData; report_related_files: report.json 2467723 B, mstrings.zip 10546 B, network.pcap 8869169 B. Semua endpoint unduh 401; cookie id halaman tidak cukup.
+- Artefak HA (bukan IOC jaringan): 3zz3ktiy.0.cs dc336e1b65aff46bab1b9011a44c57ea22c41f05daf16a5c63568011704d44a1; 3zz3ktiy.cmdline ec0e54d28742f3f8eb6f23037425ab58003ecbba6788432e5f5fc521d48baaaa; 3zz3ktiy.out fa56bd670a8f7cee8bfa07b74075ec29508b06e778a091fbed76a44a25bb8227; __PSScriptPolicyTest 96ad1146eb96877eab5942ae0736b82d8b5e2039a80d3d6932665c1a4c87dcf7.
+- VirusTotal ffap.bba: UI metadata 429; OTX 0 pulses; MalShare meminta CAPTCHA; MalwareBazaar/URLhaus/ThreatFox memakai Cloudflare/verify-ua.
+- UnpacMe: hanya mengembalikan SPA; tidak ada hasil API yang bisa dipakai.
+- MalShare: detail/unduhan memerlukan login; daftar publik hanya memuat f2656c2332897444bb596d933683b3142210557d8da232736625f6399c0e1934, bukan sampel ini.
+- URLhaus/ThreatFox: Unauthorized atau verify-ua.
+- urlscan.io: 15 scan untuk IP. Scan /901 dan /907 berisi halaman error 404 Chrome ("THIS PAGE CAN'T BE FOUND"), sekitar 180 KB, bukan source. Dua scan menangkap ffap.bba (8.619.632 bytes, SHA-256 ce887876...; dan 8.190.576 bytes, SHA-256 81b5b622...), tetapi tombol unduh mengarah ke origin 85.234.100.100 yang sudah mati; urlscan tidak menghosting file tersebut.
+- Wayback CDX: "Internet Archive: Temporarily Offline".
+- Sourcegraph/GitHub: tidak ada exact match; grep.app diblokir; searchcode tidak tersedia.
+- CIRCL hashlookup: 404 non-existing SHA-256.
+- MalwareTips: 403 Cloudflare challenge.
+- Joe Sandbox: pencarian 403; hasil yang muncul (z3081707.exe) tidak terkait.
+- Websearch untuk hash, nama file, URL, dan command: tidak menemukan source yang dapat diunduh.
+- Rute publik tanpa autentikasi dinyatakan habis per 2026-12-08.
+
+LANGKAH BERIKUTNYA (MANUAL/AUTENTIKASI):
+1. Unduh Z308.ps1 via browser yang sudah login ke VirusTotal/MalwareBazaar/ANY.RUN/Hybrid Analysis, atau sediakan API key. Halaman HA publik 8ab91074... sudah memberi report ID 6b15516051267bc61e00e58e, tetapi unduhan report/sample tetap 401.
+2. Simpan sebagai file .txt non-eksekusi di source-asli/ dan verifikasi SHA-256 b1617c27735930c6f90d01eca2c6780c9941578b792ab619161d96b2249e72ae serta ukuran 498333 bytes.
+3. Sertakan munlq.txt asli bila tersedia; jangan menjalankan isinya.
+4. Setelah source diperoleh, cocokkan fragmen HA (csc/%TEMP%\3zz3ktiy, decoder array, GET /yrjrs/ffap.bba) dengan source asli; jangan menjalankan sample.

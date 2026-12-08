@@ -1,0 +1,3 @@
+# Entrypoint yang didokumentasikan, bukan file asli.
+# Isi perintah:
+powershell -NoProfile -NonInteractive -ExecutionPolicy Bypass -File host.ps1

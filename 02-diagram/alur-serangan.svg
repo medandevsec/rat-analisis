@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1400" viewBox="0 0 1920 1400">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#495057"/></marker></defs>
+<rect x="0" y="0" width="1920" height="1400" fill="#ffffff"/>
+<text x="60" y="58" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#111">RAT/TDS - Analisis Kampanye</text>
+<text x="60" y="90" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#555">Analisis statis - IOC defanged</text>
+<text x="60" y="145" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#0d6efd">KAMPANYE A — TDS / CLOAKER (mangatraffichub[.]pics)</text>
+<text x="60" y="795" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#198754">KAMPANYE B — CLICKFIX (dokumen insiden)</text>
+<rect x="60" y="180" width="280" height="90" rx="12" ry="12" fill="#fff3cd" stroke="#d39e00" stroke-width="2.5"/>
+<text x="200.0" y="211.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111">Lure / malvertising / SEO</text>
+<text x="200.0" y="230.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">query: contec ead,</text>
+<text x="200.0" y="249.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">check exam results</text>
+<rect x="400" y="180" width="340" height="90" rx="12" ry="12" fill="#cfe2ff" stroke="#0d6efd" stroke-width="2.5"/>
+<text x="570.0" y="211.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111">animearbacademy[.]pics</text>
+<text x="570.0" y="230.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">indexactiverevenue.php</text>
+<text x="570.0" y="249.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">flow_id=109 (TDS/cloaker)</text>
+<rect x="800" y="110" width="300" height="90" rx="12" ry="12" fill="#e2d9f3" stroke="#6f42c1" stroke-width="2.5"/>
+<text x="950.0" y="141.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111">FingerprintJS f.js</text>
+<text x="950.0" y="160.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">ThumbmarkJS t.js</text>
+<text x="950.0" y="179.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">(anti-bot / fingerprint)</text>
+<rect x="800" y="260" width="300" height="90" rx="12" ry="12" fill="#ffe5d0" stroke="#fd7e14" stroke-width="2.5"/>
+<text x="950.0" y="291.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111">Cloaker decision</text>
+<text x="950.0" y="310.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">token + geo + UA +</text>
+<text x="950.0" y="329.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">fingerprint</text>
+<rect x="1200" y="100" width="300" height="90" rx="12" ry="12" fill="#e5e5e5" stroke="#6c757d" stroke-width="2.5"/>
+<text x="1350.0" y="131.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111">Bot / scanner / direct</text>
+<text x="1350.0" y="150.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">52 B &#x27;File not found&#x27;</text>
+<text x="1350.0" y="169.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">atau apex 502</text>
+<rect x="1200" y="240" width="320" height="90" rx="12" ry="12" fill="#f8d7da" stroke="#dc3545" stroke-width="2.5"/>
+<text x="1360.0" y="271.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111">1xtyq[.]mangatraffichub[.]pics</text>
+<text x="1360.0" y="290.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">uukz38[.]animetrafficpro[.]pics</text>
+<text x="1360.0" y="309.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">?token</text>
+<rect x="1200" y="380" width="320" height="90" rx="12" ry="12" fill="#f8d7da" stroke="#dc3545" stroke-width="2.5"/>
+<text x="1360.0" y="411.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111">Injected JS payload</text>
+<text x="1360.0" y="430.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">Defender: Trojan:JS/</text>
+<text x="1360.0" y="449.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">Phish.AKP!ams</text>
+<rect x="1200" y="520" width="320" height="90" rx="12" ry="12" fill="#f8d7da" stroke="#dc3545" stroke-width="2.5"/>
+<text x="1360.0" y="551.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111">Final payload</text>
+<text x="1360.0" y="570.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">info-stealer / malicious</text>
+<text x="1360.0" y="589.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">extension / RAT</text>
+<rect x="1200" y="660" width="320" height="70" rx="12" ry="12" fill="#f5c2c7" stroke="#b02a37" stroke-width="2.5"/>
+<text x="1360.0" y="700.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111">C2 / exfiltration</text>
+<rect x="60" y="830" width="280" height="90" rx="12" ry="12" fill="#fff3cd" stroke="#d39e00" stroke-width="2.5"/>
+<text x="200.0" y="861.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111">ClickFix lure</text>
+<text x="200.0" y="880.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">fake Cloudflare</text>
+<text x="200.0" y="899.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">verification</text>
+<rect x="400" y="830" width="340" height="90" rx="12" ry="12" fill="#d1e7dd" stroke="#198754" stroke-width="2.5"/>
+<text x="570.0" y="861.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111">User runs PowerShell</text>
+<text x="570.0" y="880.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">curl.exe -&gt; munlq.txt +</text>
+<text x="570.0" y="899.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">Z308.ps1 (85[.]234[.]100[.]100)</text>
+<rect x="800" y="830" width="300" height="90" rx="12" ry="12" fill="#cfe2ff" stroke="#0d6efd" stroke-width="2.5"/>
+<text x="950.0" y="861.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111">Z308.ps1 loader</text>
+<text x="950.0" y="880.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">AES -&gt; in-memory -&gt;</text>
+<text x="950.0" y="899.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">drop RAT</text>
+<rect x="1200" y="830" width="340" height="90" rx="12" ry="12" fill="#f8d7da" stroke="#dc3545" stroke-width="2.5"/>
+<text x="1370.0" y="861.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111">host.bat / host.ps1</text>
+<text x="1370.0" y="880.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">Chrome Native Messaging</text>
+<text x="1370.0" y="899.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">com.mxokkyqjfxtd</text>
+<rect x="1200" y="970" width="340" height="90" rx="12" ry="12" fill="#f8d7da" stroke="#dc3545" stroke-width="2.5"/>
+<text x="1370.0" y="1001.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111">Fake &#x27;Save to Google Drive&#x27;</text>
+<text x="1370.0" y="1020.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">ext cjidepdkoojipkagmkmak-</text>
+<text x="1370.0" y="1039.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">nboncpgojia</text>
+<rect x="1200" y="1110" width="340" height="70" rx="12" ry="12" fill="#f5c2c7" stroke="#b02a37" stroke-width="2.5"/>
+<text x="1370.0" y="1150.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111">C2: 68[.]164[.]4[.]84 / 158[.]140[.]174[.]67</text>
+<rect x="60" y="970" width="1000" height="90" rx="12" ry="12" fill="#f8f9fa" stroke="#adb5bd" stroke-width="2.5"/>
+<text x="560.0" y="1001.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111">BUKTI KUNCI</text>
+<text x="560.0" y="1020.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">2 scan urlscan | TLS Let&#x27;s Encrypt YE1 (2026-12-04) | Defender Trojan:JS/Phish.AKP!ams</text>
+<text x="560.0" y="1039.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">Domain terdaftar 2026-12-03 (3 domain dalam 31 detik) | apexDomainAgeDays=3, domainAgeDays=0</text>
+<rect x="60" y="1080" width="1000" height="190" rx="12" ry="12" fill="#f8f9fa" stroke="#adb5bd" stroke-width="2.5"/>
+<text x="560.0" y="1132.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111">CATATAN &amp; REKOMENDASI</text>
+<text x="560.0" y="1151.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">- Dua kampanye TERPISAH; jangan gabungkan IOC tanpa telemetry.</text>
+<text x="560.0" y="1170.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">- Cloaker: skeleton 835/847 B, &lt;script&gt; kosong; payload hanya untuk korban.</text>
+<text x="560.0" y="1189.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">- Cloudflare edge AS13335 shared: blokir domain/SNI/Host, BUKAN seluruh IP.</text>
+<text x="560.0" y="1208.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">- crt.sh 0 entri (kemungkinan lag); URLhaus/ThreatFox/OTX butuh auth.</text>
+<text x="560.0" y="1227.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#111">- Jangan eksekusi payload; gunakan sandbox/VM terisolasi.</text>
+<line x1="340" y1="225" x2="400" y2="225" stroke="#495057" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="740" y1="225" x2="800" y2="155" stroke="#495057" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="740" y1="225" x2="800" y2="305" stroke="#495057" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="1100" y1="305" x2="1200" y2="145" stroke="#495057" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="1100" y1="305" x2="1200" y2="285" stroke="#495057" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="1360" y1="330" x2="1360" y2="380" stroke="#495057" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="1360" y1="470" x2="1360" y2="520" stroke="#495057" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="1360" y1="610" x2="1360" y2="660" stroke="#495057" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="340" y1="875" x2="400" y2="875" stroke="#495057" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="740" y1="875" x2="800" y2="875" stroke="#495057" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="1100" y1="875" x2="1200" y2="875" stroke="#495057" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="1370" y1="920" x2="1370" y2="970" stroke="#495057" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="1370" y1="1060" x2="1370" y2="1110" stroke="#495057" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="1160" y="215" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#6c757d">bot / direct</text>
+<text x="1150" y="352" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#dc3545">targeted victim</text>
+<text x="60" y="1335" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#777">Seluruh artefak didefang; folder RAT diproteksi HTTP 403.</text>
+</svg>

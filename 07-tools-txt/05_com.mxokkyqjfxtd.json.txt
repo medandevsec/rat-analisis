@@ -1,0 +1,9 @@
+{
+  "name": "com.mxokkyqjfxtd",
+  "description": "<teks kamuflase>",
+  "path": "host.bat",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://cjidepdkoojipkagmkmaknboncpgojia/"
+  ]
+}

@@ -1,0 +1,45 @@
+Windows Registry Editor Version 5.00
+
+; RAT/TDS URLBlocklist
+; Cakupan: 13 hostname (3 apex, 3 www, 6 subdomain, 1 domain afiliasi).
+; Wildcard [*.] mencakup apex dan seluruh subdomain.
+
+; Microsoft Edge
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Edge\URLBlocklist]
+"1"="mangatraffichub.pics"
+"2"="[*.]mangatraffichub.pics"
+"3"="www.mangatraffichub.pics"
+"4"="b0v.mangatraffichub.pics"
+"5"="1xtyq.mangatraffichub.pics"
+"6"="tfvq.mangatraffichub.pics"
+"7"="aobuy4.mangatraffichub.pics"
+"8"="1lnbot.mangatraffichub.pics"
+"9"="animetrafficpro.pics"
+"10"="[*.]animetrafficpro.pics"
+"11"="www.animetrafficpro.pics"
+"12"="uukz38.animetrafficpro.pics"
+"13"="animearbacademy.pics"
+"14"="[*.]animearbacademy.pics"
+"15"="www.animearbacademy.pics"
+"16"="pearsonview.com"
+"17"="[*.]pearsonview.com"
+
+; Google Chrome
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\URLBlocklist]
+"1"="mangatraffichub.pics"
+"2"="[*.]mangatraffichub.pics"
+"3"="www.mangatraffichub.pics"
+"4"="b0v.mangatraffichub.pics"
+"5"="1xtyq.mangatraffichub.pics"
+"6"="tfvq.mangatraffichub.pics"
+"7"="aobuy4.mangatraffichub.pics"
+"8"="1lnbot.mangatraffichub.pics"
+"9"="animetrafficpro.pics"
+"10"="[*.]animetrafficpro.pics"
+"11"="www.animetrafficpro.pics"
+"12"="uukz38.animetrafficpro.pics"
+"13"="animearbacademy.pics"
+"14"="[*.]animearbacademy.pics"
+"15"="www.animearbacademy.pics"
+"16"="pearsonview.com"
+"17"="[*.]pearsonview.com"

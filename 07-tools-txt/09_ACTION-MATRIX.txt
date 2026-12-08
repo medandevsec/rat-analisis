@@ -1,0 +1,20 @@
+ACTION MATRIX - DARI DOKUMEN
+============================
+
+Action                    | Fungsi
+--------------------------|-----------------------------------------------
+drives                    | Enumerasi drive
+list                      | Listing direktori (nama, isDir, size)
+read                      | Baca file <= 50 MB, chunk base64 512 KB
+write                     | Tulis/upload file (chunked offset), buat folder
+run                       | Mulai proses dari path
+exec                      | Jalankan cmd/powershell (<= 64 KB, timeout 30 s)
+update-extension-apply    | Ekstrak ZIP ke ExtensionPath, pertahankan manifest.key
+
+Kapabilitas ekstensi:
+- cookies + <all_urls>       : cookie sesi
+- content script + scripting : form/token capture
+- clipboardRead/Write        : isi clipboard
+- history/topSites/bookmarks/tabs : profiling
+- management                 : matikan ekstensi keamanan lain
+- nativeMessaging            : jembatan ke host.ps1

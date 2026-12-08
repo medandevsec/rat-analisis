@@ -1,0 +1,14 @@
+# PSEUDOCODE - BUKAN SOURCE ASLI
+# Stage-2 loader yang didokumentasikan sebagai Z308.ps1.
+
+1. Decode string ter-obfuscate menjadi script aktif di memori.
+2. Tampilkan jendela "verify you are human" palsu.
+3. Unduh payload terenkripsi dari C2.
+4. Dekripsi payload dengan AES di memori.
+5. Eksekusi payload in-memory (fileless).
+6. Jatuhkan paket RAT ke disk: host.*, ekstensi, file token.
+7. Jalankan payload native.
+
+# Catatan:
+# - Tidak ada kode PowerShell asli di file ini.
+# - Hubungan jendela Cloudflare dengan halaman ClickFix awal masih inferensi.

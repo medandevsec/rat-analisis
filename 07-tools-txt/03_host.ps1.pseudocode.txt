@@ -1,0 +1,20 @@
+# PSEUDOCODE - BUKAN SOURCE ASLI
+# Native messaging host yang didokumentasikan sebagai host.ps1.
+
+selama true:
+    n   = baca 4 byte (little-endian) dari stdin
+    msg = parse_json(baca n byte)
+
+    jika msg.action == "drives":  hasil = daftar drive
+    jika msg.action == "list":    hasil = listing direktori
+    jika msg.action == "read":    hasil = isi file (chunk base64)
+    jika msg.action == "write":   tulis/append file sesuai offset
+    jika msg.action == "run":     mulai proses dari path
+    jika msg.action == "exec":    jalankan perintah, ambil stdout/stderr
+    jika msg.action == "update-extension-apply": ekstrak zip ke folder ekstensi
+
+    kirim: 4 byte panjang + json(hasil) ke stdout
+
+# Catatan:
+# - Tidak ada kode PowerShell asli di file ini.
+# - Protokol: panjang 4-byte little-endian + payload JSON UTF-8.

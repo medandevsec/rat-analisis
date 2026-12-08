@@ -1,0 +1,1 @@
+powershell.exe -w h -nop -ep bypass -File Z308.ps1

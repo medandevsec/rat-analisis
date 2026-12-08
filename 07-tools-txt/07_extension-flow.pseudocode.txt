@@ -1,0 +1,17 @@
+# PSEUDOCODE - alur event ekstensi
+
+saat document_start (semua frame):
+    pasang hook pada form submit, fetch/XHR, dan clipboard
+
+saat login/submit:
+    baca nilai form + token
+    kirim ke service worker
+
+service worker:
+    baca cookie (cookies API)
+    kumpulkan data
+    kirim ke C2 / native host
+
+saat menerima perintah:
+    hasil = sendNativeMessage("com.mxokkyqjfxtd", {action, ...})
+    kirim hasil ke C2

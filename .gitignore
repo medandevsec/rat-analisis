@@ -1,0 +1,9 @@
+# Sensitive / raw - never commit
+artifacts/
+*.docx.txt
+HASHES_MASTER.txt
+report.html
+verification.html
+folder_tree.html
+diagram.html
+*.log

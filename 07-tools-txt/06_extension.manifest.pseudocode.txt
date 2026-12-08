@@ -1,0 +1,21 @@
+# PSEUDOCODE - struktur manifest ekstensi MV3
+
+{
+  "manifest_version": 3,
+  "name": "<menyamar Save to Google Drive>",
+  "permissions": [
+    "cookies", "scripting", "tabs", "history",
+    "clipboardRead", "clipboardWrite", "nativeMessaging",
+    "management"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "<file>"
+  },
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "run_at": "document_start",
+    "world": "MAIN",
+    "js": ["<file>"]
+  }]
+}
